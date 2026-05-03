@@ -6,7 +6,7 @@ An **AI-powered data analysis web application** built using **Streamlit** that a
 
 ## 🌐 Live Demo
 
-👉 https://ai-data-analyst-agent-cqjyqkdbfwqbskzmwr6qr2.streamlit.app
+👉 https://ai-data-analyst-agent-cqyjqkdbfwqbskzmwr6qr2.streamlit.app/
 
 ---
 
