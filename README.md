@@ -1,5 +1,5 @@
 ## 🌐 Live Demo
-👉 https://ai-data-analyst-agent-cqjyqkdbfwqbskzmwr6qr2.streamlit.app
+👉 https://ai-data-analyst-agent-cqyjqkdbfwqbskzmwr6qr2.streamlit.app/
 
 # 🚀 AI Data Analyst Agent
 
