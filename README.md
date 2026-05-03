@@ -1,3 +1,6 @@
+## 🌐 Live Demo
+👉 https://ai-data-analyst-agent-cqjyqkdbfwqbskzmwr6qr2.streamlit.app
+
 # 🚀 AI Data Analyst Agent
 
 An AI-powered data analysis web app built using **Streamlit**, designed to automatically generate insights, visualizations, and executive summaries from CSV datasets.
