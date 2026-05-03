@@ -1,0 +1,20 @@
+# Virtual Environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+
+# System files
+.DS_Store
+
+# Streamlit cache
+.streamlit/
+
+# VS Code settings (optional)
+.vscode/
